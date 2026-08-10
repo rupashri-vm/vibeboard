@@ -1,0 +1,96 @@
+.saved-page {
+  padding: 2rem;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.saved-page h1 {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  color: var(--accent);
+  margin-bottom: 2rem;
+}
+
+.empty {
+  color: var(--muted);
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.boards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.saved-card {
+  background: var(--surface);
+  padding: 1.25rem;
+  border: 1px solid #2a2a2a;
+}
+
+.saved-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.saved-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 1.3rem;
+  color: var(--accent);
+}
+
+.saved-card p {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-top: 0.2rem;
+}
+
+.saved-card p span {
+  color: var(--text);
+}
+
+.mini-palette {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.mini-swatch {
+  width: 1.2rem;
+  height: 1.2rem;
+  border-radius: 50%;
+  border: 1px solid #333;
+}
+
+.mini-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.mini-grid img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  filter: saturate(0.8);
+}
+
+.saved-card button {
+  background: transparent;
+  border: 1px solid #444;
+  color: var(--muted);
+  padding: 0.4rem 1rem;
+  font-family: 'DM Mono', monospace;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.saved-card button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}

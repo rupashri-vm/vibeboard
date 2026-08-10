@@ -1,0 +1,25 @@
+.home {
+  padding: 2rem;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.hero {
+  text-align: center;
+  padding: 3rem 0 1rem;
+}
+
+.tagline {
+  color: var(--muted);
+  font-size: 0.95rem;
+  letter-spacing: 0.15em;
+  margin-top: 0.5rem;
+}
+
+.saved-msg {
+  text-align: center;
+  color: var(--accent);
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+  margin: 1rem 0;
+}

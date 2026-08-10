@@ -1,0 +1,16 @@
+.loader {
+  text-align: center;
+  margin: 3rem auto;
+  color: var(--muted);
+  font-size: 1rem;
+  letter-spacing: 0.1em;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.dots {
+  animation: blink 1.2s infinite;
+}
